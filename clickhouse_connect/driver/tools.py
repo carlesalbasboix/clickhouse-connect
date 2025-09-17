@@ -20,7 +20,7 @@ def insert_file(client: Client,
     else:
         full_table = quote_identifier(table)
     if not fmt:
-        fmt = 'CSV' if column_names else 'CSVWithNames'
+        fmt = 'CSVWithNames' if column_names else 'CSV'
     if compression is None:
         if file_path.endswith('.gzip') or file_path.endswith('.gz'):
             compression = 'gzip'
